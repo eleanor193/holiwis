@@ -1,0 +1,12 @@
+{
+	"name": "holiwis-language",
+	"version": "1.0.0",
+	"description": "A tiny word generator for the Holiwis language",
+	"devDependencies": {
+	  "live-server": "^1.2.2"
+	},
+	"scripts": {
+	  "dev": "live-server"
+	}
+  }
+  

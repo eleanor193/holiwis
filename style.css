@@ -1,0 +1,61 @@
+
+body {
+    font-family: 'Press Start 2P', cursive;
+    text-align: center;
+    background-color: #ffc0cb; 
+    position: relative;
+    overflow: hidden;
+    display:flex; flex-direction:column; justify-content:center;
+    min-height:100vh;
+}
+
+h1 {
+    color: #f74aa7; 
+  }
+
+button {
+    padding: 15px 20px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 22px;
+    cursor: pointer;
+    background-color: #ff69b4; 
+    border: 2px solid #fff;
+    border-radius: 8px;
+    color: white;
+    transition: transform 0.2s;
+    margin-top: 30px;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#word-display {
+    margin-top: 80px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #800080; 
+}
+
+.cinnamoroll {
+    position: absolute;
+    bottom: -50px; 
+    width: 50px;
+    height: auto;
+    pointer-events: none;
+    animation: floatUp 10s linear infinite;
+}
+
+/* Floating keyframes */
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% { opacity: 1; }
+    50% { transform: translateY(-50vh) rotate(15deg); }
+    100% {
+        transform: translateY(-110vh) rotate(-15deg);
+        opacity: 0;
+    }
+}
